@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.exe
+depotkeys.json
+tokens.json
+_patch.py
+_patch2.py
+_shrink.py
